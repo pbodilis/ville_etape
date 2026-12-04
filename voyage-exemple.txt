@@ -1,0 +1,7 @@
+# Une étape par ligne : Ville:jours   (ou "Ville, Pays:jours", ou "Q90:jours")
+Paris:3
+Lyon:2
+Annecy:2
+Chamonix-Mont-Blanc:4
+Turin, Italie:2
+Nice:3

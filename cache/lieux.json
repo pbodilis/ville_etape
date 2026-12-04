@@ -1,0 +1,130 @@
+{
+ "Lisbonne": {
+  "qid": "Q597",
+  "name": "Lisbonne",
+  "country": "Portugal",
+  "iso3": "PRT",
+  "lat": 38.708042,
+  "lon": -9.139016
+ },
+ "Porto": {
+  "qid": "Q36433",
+  "name": "Porto",
+  "country": "Portugal",
+  "iso3": "PRT",
+  "lat": 41.15,
+  "lon": -8.610833333
+ },
+ "Saint-Jacques-de-Compostelle": {
+  "qid": "Q14314",
+  "name": "Saint-Jacques-de-Compostelle",
+  "country": "Espagne",
+  "iso3": "ESP",
+  "lat": 42.883333333,
+  "lon": -8.533333333
+ },
+ "Bilbao": {
+  "qid": "Q8692",
+  "name": "Bilbao",
+  "country": "Espagne",
+  "iso3": "ESP",
+  "lat": 43.263055555,
+  "lon": -2.935
+ },
+ "Bordeaux": {
+  "qid": "Q1479",
+  "name": "Bordeaux",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 44.837777777,
+  "lon": -0.579444444
+ },
+ "Toulouse": {
+  "qid": "Q7880",
+  "name": "Toulouse",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 43.604444444,
+  "lon": 1.443333333
+ },
+ "Barcelone": {
+  "qid": "Q1492",
+  "name": "Barcelone",
+  "country": "Espagne",
+  "iso3": "ESP",
+  "lat": 41.3825,
+  "lon": 2.176944444
+ },
+ "Valence, Espagne": {
+  "qid": "Q8818",
+  "name": "Valence",
+  "country": "Espagne",
+  "iso3": "ESP",
+  "lat": 39.47,
+  "lon": -0.376388888
+ },
+ "Grenade, Espagne": {
+  "qid": "Q8810",
+  "name": "Grenade",
+  "country": "Espagne",
+  "iso3": "ESP",
+  "lat": 37.175,
+  "lon": -3.6
+ },
+ "Séville": {
+  "qid": "Q8717",
+  "name": "Séville",
+  "country": "Espagne",
+  "iso3": "ESP",
+  "lat": 37.388611111,
+  "lon": -5.995
+ },
+ "Paris": {
+  "qid": "Q90",
+  "name": "Paris",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 48.856666666,
+  "lon": 2.352222222
+ },
+ "Lyon": {
+  "qid": "Q456",
+  "name": "Lyon",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 45.7675,
+  "lon": 4.835
+ },
+ "Annecy": {
+  "qid": "Q50189",
+  "name": "Annecy",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 45.899166666,
+  "lon": 6.129444444
+ },
+ "Chamonix-Mont-Blanc": {
+  "qid": "Q83236",
+  "name": "Chamonix-Mont-Blanc",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 45.922222222,
+  "lon": 6.868888888
+ },
+ "Turin, Italie": {
+  "qid": "Q495",
+  "name": "Turin",
+  "country": "Italie",
+  "iso3": "ITA",
+  "lat": 45.079166666,
+  "lon": 7.676111111
+ },
+ "Nice": {
+  "qid": "Q33959",
+  "name": "Nice",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 43.701944444,
+  "lon": 7.268333333
+ }
+}
